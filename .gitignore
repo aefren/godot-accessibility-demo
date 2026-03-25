@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported builds
+/export/
+*.exe
+*.apk
+*.aab
+*.dmg
+*.app
+
+# Accessibility saves generated at runtime
+/ax/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*.tmp
+*.swp

@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3]
+
+; The script builds all UI at runtime — this .tscn only declares
+; the root node and assigns the script. Nothing else is needed.
+
+[ext_resource type="Script" path="res://scripts/demo_menu.gd" id="1_menu"]
+
+; Root node type Control — matches "extends Control" in the script.
+[node name="AccessibleMenuExample" type="Control"]
+; Fills the entire window (equivalent to set_anchors_preset(PRESET_FULL_RECT)).
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
