@@ -94,4 +94,4 @@ See `scripts/demo_menu.gd` and `scenes/demo_menu.tscn` for a complete working ex
 
 ## License
 
-The `godot-screenreader` and `nvda_integration` addons are MIT licensed (Copyright 2024 badgernested/PunishedFelix). Original NVDA integration by NightBlade.
+This demo's own code is released under the [MIT License](LICENSE). The bundled `godot-screenreader` and `nvda_integration` addons are also MIT licensed (Copyright 2024 badgernested/PunishedFelix). Original NVDA integration by NightBlade.
